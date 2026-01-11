@@ -1,0 +1,7 @@
+{
+  "name": "Impulso Jovem Dashboard",
+  "description": "Uma plataforma interativa que conecta jovens a oportunidades empreendedoras locais com ferramentas de desenvolvimento de negócios baseadas em inteligência artificial.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

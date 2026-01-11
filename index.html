@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impulso Jovem | Plataforma de Empreendedorismo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-purple: #6366f1;
+            --brand-deep: #4338ca;
+            --brand-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+        }
+        body { 
+          font-family: 'Plus Jakarta Sans', sans-serif; 
+          transition: background-color 0.3s ease;
+          background-color: #f8fafc;
+        }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        
+        /* Gradients da imagem */
+        .bg-gradient-premium {
+            background: linear-gradient(180deg, #1e1b4b 0%, #4338ca 100%);
+        }
+        .bg-gradient-vibrant {
+            background: linear-gradient(90deg, #6366f1 0%, #a855f7 100%);
+        }
+        
+        /* Efeito de Card da Imagem */
+        .premium-card {
+            background: white;
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .premium-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-[#f8fafc] text-slate-900 dark:bg-slate-950 dark:text-white">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
